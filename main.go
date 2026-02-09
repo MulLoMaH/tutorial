@@ -19,7 +19,6 @@ func main() {
 		switch choice {
 		case 1:
 			newTask()
-			fmt.Print(tasks)
 		case 2:
 			allTask()
 		case 3:
